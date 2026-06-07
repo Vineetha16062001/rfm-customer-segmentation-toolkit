@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: rfm-customer-segmentation-toolkit
+message: "RFM and clustering segmentation on 750k retail transactions."
+authors: [{family-names: "Rangineni", given-names: "Vineetha"}]
+date-released: "2025-06-21"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Vineetha16062001/rfm-customer-segmentation-toolkit"

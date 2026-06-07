@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/vineetha-portfolio/projects/rfm-customer-segmentation-toolkit/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/vineetha-portfolio/projects/rfm-customer-segmentation-toolkit
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 13 items
+
+tests/test_data.py::test_deterministic[11] PASSED                        [  7%]
+tests/test_data.py::test_deterministic[23] PASSED                        [ 15%]
+tests/test_data.py::test_features_have_expected_columns PASSED           [ 23%]
+tests/test_data.py::test_features_one_row_per_customer PASSED            [ 30%]
+tests/test_metrics.py::test_largest_segment_share_in_range PASSED        [ 38%]
+tests/test_metrics.py::test_silhouette_on_obvious_clusters PASSED        [ 46%]
+tests/test_metrics.py::test_davies_bouldin_finite PASSED                 [ 53%]
+tests/test_metrics.py::test_aov_spread_zero_when_one_cluster PASSED      [ 61%]
+tests/test_runner.py::test_runner_smoke_lite PASSED                      [ 69%]
+tests/test_segmenters.py::test_quantile_rfm_shape PASSED                 [ 76%]
+tests/test_segmenters.py::test_kmeans_rfm_shape PASSED                   [ 84%]
+tests/test_segmenters.py::test_kmeans_extended_shape PASSED              [ 92%]
+tests/test_segmenters.py::test_dbscan_returns_labels PASSED              [100%]
+
+============================== 13 passed in 2.16s ==============================
